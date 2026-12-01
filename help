@@ -1,4 +1,4 @@
-dx build --platform web --release
+dx build --platform web --release --debug-symbols false
 
 docker build \
   --no-cache \

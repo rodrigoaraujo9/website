@@ -190,7 +190,7 @@ pub fn Projects() -> Element {
 
                     a {
                         class: "project-card",
-                        href: "https://www.youtube.com/watch?v=eTm6S2exbDQ",
+                        href: "https://murph.build",
                         target: "_blank",
                         rel: "noopener noreferrer",
 
